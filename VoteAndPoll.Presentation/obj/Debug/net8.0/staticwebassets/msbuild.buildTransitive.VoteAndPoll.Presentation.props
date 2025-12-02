@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../buildMultiTargeting/VoteAndPoll.Presentation.props" />
+</Project>

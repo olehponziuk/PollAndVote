@@ -1,0 +1,10 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=87856e65_002D8f1d_002D4886_002D8e87_002D4325a4266a7c/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="Handle_WithValidCommand_ShouldCreateAndAddPoll" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;NUnit3x::A2AEFC3F-1AA0-4484-8CC9-4FF2D4DE9C1B::net8.0::VoteAndPoll.Application.Tests.CreatePollHandlerTests.Handle_WithValidCommand_ShouldCreateAndAddPoll&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::A2AEFC3F-1AA0-4484-8CC9-4FF2D4DE9C1B::net8.0::VoteAndPoll.Application.Tests.CreatePollHandlerTests.Handle_WithClosingTime_ShouldCreatePollWithClosingTime&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::A2AEFC3F-1AA0-4484-8CC9-4FF2D4DE9C1B::net8.0::VoteAndPoll.Application.Tests.GetAllPollsHandlerTests.Handle_WithCancellationToken_ShouldPassToken&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::A2AEFC3F-1AA0-4484-8CC9-4FF2D4DE9C1B::net8.0::VoteAndPoll.Application.Tests.VoteOneHandlerTests.Handle_WithMultipleVotes_ShouldIncrementVoteCount&lt;/TestId&gt;
+    &lt;TestId&gt;NUnit3x::A2AEFC3F-1AA0-4484-8CC9-4FF2D4DE9C1B::net8.0::VoteAndPoll.Application.Tests.GetOnePollHandlerTests.Handle_ShouldReturnPollIdAsString&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>

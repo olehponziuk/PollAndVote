@@ -1,0 +1,12 @@
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Domain/bin/Debug/net8.0/VoteAndPoll.Domain.deps.json
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Domain/bin/Debug/net8.0/VoteAndPoll.Domain.dll
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Domain/bin/Debug/net8.0/VoteAndPoll.Domain.pdb
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Domain/obj/Debug/net8.0/VoteAndPoll.Domain.csproj.AssemblyReference.cache
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Domain/obj/Debug/net8.0/VoteAndPoll.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Domain/obj/Debug/net8.0/VoteAndPoll.Domain.AssemblyInfoInputs.cache
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Domain/obj/Debug/net8.0/VoteAndPoll.Domain.AssemblyInfo.cs
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Domain/obj/Debug/net8.0/VoteAndPoll.Domain.csproj.CoreCompileInputs.cache
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Domain/obj/Debug/net8.0/VoteAndPoll.Domain.dll
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Domain/obj/Debug/net8.0/refint/VoteAndPoll.Domain.dll
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Domain/obj/Debug/net8.0/VoteAndPoll.Domain.pdb
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Domain/obj/Debug/net8.0/ref/VoteAndPoll.Domain.dll

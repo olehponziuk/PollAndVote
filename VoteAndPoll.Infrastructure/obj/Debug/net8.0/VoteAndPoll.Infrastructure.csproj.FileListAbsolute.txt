@@ -1,0 +1,17 @@
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Infrastructure/bin/Debug/net8.0/VoteAndPoll.Infrastructure.deps.json
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Infrastructure/bin/Debug/net8.0/VoteAndPoll.Infrastructure.dll
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Infrastructure/bin/Debug/net8.0/VoteAndPoll.Infrastructure.pdb
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Infrastructure/bin/Debug/net8.0/VoteAndPoll.Application.dll
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Infrastructure/bin/Debug/net8.0/VoteAndPoll.Domain.dll
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Infrastructure/bin/Debug/net8.0/VoteAndPoll.Application.pdb
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Infrastructure/bin/Debug/net8.0/VoteAndPoll.Domain.pdb
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Infrastructure/obj/Debug/net8.0/VoteAndPoll.Infrastructure.csproj.AssemblyReference.cache
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Infrastructure/obj/Debug/net8.0/VoteAndPoll.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Infrastructure/obj/Debug/net8.0/VoteAndPoll.Infrastructure.AssemblyInfoInputs.cache
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Infrastructure/obj/Debug/net8.0/VoteAndPoll.Infrastructure.AssemblyInfo.cs
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Infrastructure/obj/Debug/net8.0/VoteAndPoll.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Infrastructure/obj/Debug/net8.0/VoteAndP.6EFAE44E.Up2Date
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Infrastructure/obj/Debug/net8.0/VoteAndPoll.Infrastructure.dll
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Infrastructure/obj/Debug/net8.0/refint/VoteAndPoll.Infrastructure.dll
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Infrastructure/obj/Debug/net8.0/VoteAndPoll.Infrastructure.pdb
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Infrastructure/obj/Debug/net8.0/ref/VoteAndPoll.Infrastructure.dll

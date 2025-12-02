@@ -1,0 +1,15 @@
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Application/bin/Debug/net8.0/VoteAndPoll.Application.deps.json
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Application/bin/Debug/net8.0/VoteAndPoll.Application.dll
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Application/bin/Debug/net8.0/VoteAndPoll.Application.pdb
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Application/bin/Debug/net8.0/VoteAndPoll.Domain.dll
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Application/bin/Debug/net8.0/VoteAndPoll.Domain.pdb
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Application/obj/Debug/net8.0/VoteAndPoll.Application.csproj.AssemblyReference.cache
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Application/obj/Debug/net8.0/VoteAndPoll.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Application/obj/Debug/net8.0/VoteAndPoll.Application.AssemblyInfoInputs.cache
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Application/obj/Debug/net8.0/VoteAndPoll.Application.AssemblyInfo.cs
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Application/obj/Debug/net8.0/VoteAndPoll.Application.csproj.CoreCompileInputs.cache
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Application/obj/Debug/net8.0/VoteAndP.97FE0480.Up2Date
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Application/obj/Debug/net8.0/VoteAndPoll.Application.dll
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Application/obj/Debug/net8.0/refint/VoteAndPoll.Application.dll
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Application/obj/Debug/net8.0/VoteAndPoll.Application.pdb
+/Users/oleh/RiderProjects/Quiz_Microservices/VoteAndPoll/VoteAndPoll.Application/obj/Debug/net8.0/ref/VoteAndPoll.Application.dll
